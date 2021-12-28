@@ -11,6 +11,8 @@
 |8|-|Hot Glue Gun| Use for attachment of things in robot||   
 
 ## REFERENCE
-1 - Youtube video 
-  https://youtu.be/ellRidf0aRk
-2 - 
+### Youtube video 
+  https://youtu.be/ellRidf0aRk 
+
+### WEBSITE LINK 
+https://www.google.com/url?sa=t&source=web&rct=j&url=https://create.arduino.cc/projecthub/projects/tags/animals&ved=2ahUKEwjftruK94b1AhUJfnAKHeKtDsQQFnoECAcQAQ&usg=AOvVaw2tBaxCBQN-5gB4L_LE-3v7
