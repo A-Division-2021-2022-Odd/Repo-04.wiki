@@ -16,3 +16,6 @@
 
 ### WEBSITE LINK 
 https://www.google.com/url?sa=t&source=web&rct=j&url=https://create.arduino.cc/projecthub/projects/tags/animals&ved=2ahUKEwjftruK94b1AhUJfnAKHeKtDsQQFnoECAcQAQ&usg=AOvVaw2tBaxCBQN-5gB4L_LE-3v7
+
+### IMAGES 
+![robot image](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.robotshop.com%2Fcommunity%2Frobots%2Fshow%2Fwalter-the-arduino-photovore-insect-robot&psig=AOvVaw2PSv-gHu7mQdd99r3ueY4I&ust=1640797626110000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCMjgytf9hvUCFQAAAAAdAAAAABAJ)
