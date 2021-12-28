@@ -1,0 +1,16 @@
+#  Table 1 INFORMATION COLLECTED BY VARIOUS SOURCE
+|SL NO| COMPONENTS OR PARTS USED ELECTRONICS |COMPONENTS OR PARTS USED MECHANICAL|MECHANISM/WORKING PRINICIPLE IDENTIFIED| LINKS|
+|-----|--------------------------------------|-----------------------------------|---------------------------------------|------|
+|1|SparkFun Arduino pro mini 328 5v/16MHZ| -| Use  for programming for kinematic animal||
+|2|Ultrasonic Sensor-HC-SR04|-| Use for sensing obstacles ||
+|3|Photodiode|-|Use as a detect smoke infrared radiation ||
+|4|Resistor 100K ohm|-|To restrict the electric current to certain level in robot||
+|5|MG905 Metal Geared Micro Servo|-| Use as a power supplier||
+|6|Portable Power Pack For smartphones|-|use For Power supply for robot||
+|7|-|Soldering Iron {Generic}|use for soldering of things||
+|8|-|Hot Glue Gun| Use for attachment of things in robot||   
+
+## REFERENCE
+1 - Youtube video 
+  https://youtu.be/ellRidf0aRk
+2 - 
