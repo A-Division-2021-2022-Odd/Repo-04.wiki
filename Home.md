@@ -1,7 +1,8 @@
 # KINAMATIC ANIMALS 
 ## Kinematic Animal which is used to describe the motion of the body and limbs of the animal 
 ### We have taken as a reference bot as given below 
-# THE ARDUINO INSECT BOT
+#  REFERENCE MODEL;1
+## THE ARDUINO INSECT BOT
 ### We have referred this model by You tube and Project Hub website at below we have given the link  
 ##   Table 1 INFORMATION COLLECTED BY VARIOUS SOURCE
 |SL NO| COMPONENTS OR PARTS USED ELECTRONICS |COMPONENTS OR PARTS USED MECHANICAL|MECHANISM/WORKING PRINICIPLE IDENTIFIED| LINKS|
@@ -29,6 +30,14 @@ Our bot will be almost similar but additional is the camera on it
 ## USE OF THIS BOT
 ### This insect bot can be used to detect the BLOCKAGE OF PIPES by the  CAMERA inserted in it, like for example we don't know the exact place of the BLOCKAGE in the pipe in the middle of the metro political city. If we living the bot into the pipe it can detect the blockage and capture the photo by that  we can resolve the problem. By this public will not be disturb and also taking less time to resolve the problem 
 
+# REFERENCE MODEL; 2
+## MOVABLE CAT 
+### This model is referred by the same website project hub and as well as the you tube  
+## TABLE 1 Information collected by the source
+|SLNO| COMPONENTS OR PARTS USED IN ELECTROINCS | COMPONENTS USED IN THE MECHANICAL| MECHANISUM/WORKING PRINCIPAL IDENTIFICATION |LINKS|
+|----|-----------------------------------------|----------------------------------|---------------------------------------------|-----|
+|1| CAT MODEL |-| Giving external structure help to locomotion |
+ 
 
 ## MADE BY TEAM 4 MEMBERS
 |SLNO|NAME|BRANCH|ROLL NUMBER|
