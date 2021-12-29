@@ -1,5 +1,8 @@
+# KINAMATIC ANIMALS 
+## Kinematic Animal which is used to describe the motion of the body and limbs of the animal 
+### We have taken as a reference bot as given below 
 # THE ARDUINO INSECT BOT
-
+### We have referred this model by You tube and Project Hub website at below we have given the link  
 ##   Table 1 INFORMATION COLLECTED BY VARIOUS SOURCE
 |SL NO| COMPONENTS OR PARTS USED ELECTRONICS |COMPONENTS OR PARTS USED MECHANICAL|MECHANISM/WORKING PRINICIPLE IDENTIFIED| LINKS|
 |-----|--------------------------------------|-----------------------------------|---------------------------------------|------|
@@ -12,7 +15,8 @@
 |7|Small Camera|-|for taking images||
 |8|-|Soldering Iron {Generic}|use for soldering of things||
 |9|-|Hot Glue Gun| Use for attachment of things in robot||   
-
+## Parts 
+1.SPARK
 ## REFERENCE
 ### YouTube video 
   https://youtu.be/ellRidf0aRk 
