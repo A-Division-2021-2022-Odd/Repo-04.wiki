@@ -9,14 +9,12 @@
 |1|SparkFun Arduino pro mini 328 5v/16MHZ| -| Use  for programming for kinematic animal||
 |2|Ultrasonic Sensor-HC-SR04|-| Use for sensing obstacles ||
 |3|Photodiode|-|Use as a detect smoke infrared radiation ||
-|4|Resistor 100K ohm|-|To restrict the electric current to certain level in robot||
+|4|Resistor 100K ohm|-|To restrict the electric current to certain level in robot| We have referred these all item in the Project Hub website the link of the website is given here https://create.arduino.cc/projecthub/projects/tags/animals |
 |5|MG905 Metal Geared Micro Servo|-| Use as a power supplier||
 |6|Portable Power Pack For smartphones|-|use For Power supply for robot||
 |7|Small Camera|-|for taking images||
 |8|-|Soldering Iron {Generic}|use for soldering of things||
-|9|-|Hot Glue Gun| Use for attachment of things in robot||   
-## Parts 
-1.SPARK
+|9|-|Hot Glue Gun| Use for attachment of things in robot||      
 ## REFERENCE
 ### YouTube video 
   https://youtu.be/ellRidf0aRk 
@@ -33,7 +31,9 @@ Our bot will be almost similar but additional is the camera on it
 
 
 ## MADE BY TEAM 4 MEMBERS
-### ADITHYA JAGADEESH HOSAMANI
-### SOHAN B AMBLI
-### SUHAIL AHMAD IONE
-### S MOHAMMED IRSHAAD
+|SLNO|NAME|BRANCH|ROLL NUMBER|
+|----|----|---|-----------|
+|1|ADITHYA JAGADEESH HOSAMANI|CIVILENGINEERING|111|
+|2|SOHAN B AMBLI|CIVIL ENGINEERING|106|
+|3|SUHAIL AHMAD IONE| MECHANICAL ENGINEERING|127|
+|4|S MOHAMMED IRSHAAD| MECHANICAL ENGINEERING|149| 
