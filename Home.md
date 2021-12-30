@@ -1,5 +1,6 @@
 # KINAMATIC ANIMALS 
 ## Kinematic Animal which is used to describe the motion of the body and limbs of the animal 
+![](http://slidetodoc.com/presentation_image/388490b5cf60f185cc20bfdedc2734a2/image-1.jpg)
 ### We have taken as a reference bot as given below 
 #  REFERENCE MODEL;1
 ## THE ARDUINO INSECT BOT
