@@ -2,7 +2,7 @@
 ## Kinematic Animal which is used to describe the motion of the body and limbs of the animal 
 ![](http://slidetodoc.com/presentation_image/388490b5cf60f185cc20bfdedc2734a2/image-1.jpg)
 ## NEED STATEMENT
-###  Our need statement given by client is ELEPHANT
+###  Our need statement given by client is KINAMATIC ELEPHANT BOT
 ## PROBLEM DEFINITON 
 ### Need to make kinematic elephant less than 4000 Rs which should be size of 1.5ft,1.5ft,1.5ft(L,B,H) also its weight should be less than or equal to 1.5kg its power supply is given by battery special character s like from its eye the light should appear it should move its ears and truck and the time period to make it is 2 month. This is a problem definition made by need statement given by client
 ### We have taken as a reference bot as given below 
