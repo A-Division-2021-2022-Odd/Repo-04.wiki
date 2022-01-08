@@ -1,10 +1,28 @@
-# KINAMATIC ANIMALS 
+# KINEMATIC ANIMALS 
 ## Kinematic Animal which is used to describe the motion of the body and limbs of the animal 
 ![](http://slidetodoc.com/presentation_image/388490b5cf60f185cc20bfdedc2734a2/image-1.jpg)
 ## NEED STATEMENT
 ###  Our need statement given by client is KINAMATIC ELEPHANT BOT
+
+| slno | Questions by Designer | Answers by Client | objective| constraint |function | 
+|------|-----------------------|-------------------|----------|------------|---------|
+|1| What type of toy bot you want| Elephant Bot|1|-|-|
+|2| It should be a kinematic or non kinematic bot | It should be a kinematic bot |2|-|-|
+|3| What is the expected cost| Less than or equal to 4000 Rs |-|1|-|
+|4|  what should be the size of the bot |1.5ft,1.5ft,1.5ft(L,B,H)|-|2|-|
+|5|   What type of power supply should be given | battery supply |3|-|-|
+|6| What is the time duration to do this bot | 2 month|-|3|-|
+|7| What is the maximum weight of the Bot| Less than or equal to 1.5Kg |-|4|-|
+|8|How do you want to control it | It should be control by remote|4|-|-|
+|9|What kind of behavior do you expect| It should move its legs, truck and ears |-|-|1|
+|10| How much battery power do you expect| 10 Days|-|5|-|
+|11|What should be the range of the movement|1ft|-|6|-|
+|12|What type of extra feather do you want| It should be small cute and light should appear from its eyes|-|-|2|
+|13|Do you want it to make some sounds| yes so animals sound|-|-|3|
+|14|Do want it to play some music to you |Yes|-|-|4|
+|15|Do you want it to be a obstacle avoiding bot| yes|-|-|5|  
 ## PROBLEM DEFINITON 
-### Need to make kinematic elephant less than 4000 Rs which should be size of 1.5ft,1.5ft,1.5ft(L,B,H) also its weight should be less than or equal to 1.5kg its power supply is given by battery special character s like from its eye the light should appear it should move its ears and truck and the time period to make it is 2 month. This is a problem definition made by need statement given by client
+### Need to make kinematic elephant less than 4000 Rs which should be size of 1.5ft,1.5ft,1.5ft(L,B,H) also its weight should be less than or equal to 1.5kg its power supply is given by battery special character s like from its eye the light should appear and also it should be small and cut it should move its ears and truck. The bot should be obstacle avoiding bot it should play sounds and music and the time period to make it is 2 month. This is a problem definition made by need statement given by client
 ### We have taken as a reference bot as given below 
 #  REFERENCE MODEL;1
 ## THE ARDUINO INSECT BOT
