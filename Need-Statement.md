@@ -38,6 +38,6 @@ Identifying client Function
 |1| The range of movement is 1.5ft|
 |2| light appearing in the eyes of the bot|
 |3| it should play some music|
-|4|
+|4| It should be a obstacle avoiding bot|
 ## PROBLEM DEFINITON 
 ### Need to make kinematic elephant less than 4000 Rs which should be size of 1.5ft,1.5ft,1.5ft(L,B,H) also its weight should be less than or equal to 1.5kg its power supply is given by battery special character s like from its eye the light should appear and also it should be small and cute it should move its ears and truck. The bot should be obstacle avoiding bot it should play sounds and music and the time period to make it is 2 month. This is a problem definition made by need statement given by client
