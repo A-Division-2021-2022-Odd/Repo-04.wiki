@@ -12,6 +12,9 @@
 ## 1-Face part 
 ![](https://github.com/A-Division-2021-2022-Odd/Repo-04/blob/9b4334faba9aa662f0546d233c20e9c0f062a005/face%20part.jpg)
 ## 2-Ear part
+![](https://github.com/A-Division-2021-2022-Odd/Repo-04/blob/9b4334faba9aa662f0546d233c20e9c0f062a005/ears.jpg)
+## 3-Tail part
+
 ### Finally we have assembled all the things and made our elephant bot 
   ![](https://github.com/A-Division-2021-2022-Odd/Repo-04/blob/b8fa228b94464942155f7db7330bce0b4557a1a3/face.jpg)
 
